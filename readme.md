@@ -6,7 +6,7 @@
 </br>
 <code>go to your download .zip file</code>
 </br>
-<p>bash</p>
+<code>bash</code>
 </br>
 <code>docker build -t whisper-api .</code>
 </br>
