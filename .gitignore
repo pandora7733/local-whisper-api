@@ -1,0 +1,40 @@
+# --- Python 관련 ---
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+pyvenv.cfg
+*.py[cod]
+*$py.class
+__pycache__/
+
+# --- macOS 시스템 파일 (M1 Pro 사용 시 필수) ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# --- Whisper 모델 캐시 (용량이 커서 제외 필수) ---
+# 컨테이너 실행 시 다운로드되므로 저장소에 올릴 필요 없습니다.
+.cache/
+models/
+*.bin
+*.pt
+
+# --- Docker 관련 ---
+# 빌드 시 생성되는 로그나 로컬 전용 설정
+.dockerignore
+docker-compose.override.yml
+
+# --- API 테스트 및 로그 ---
+*.log
+audio_files/
+order_voice.webm
+test_audio.mp3
+.pytest_cache/
+
+# --- 환경 변수 (보안상 제외) ---
+.env
